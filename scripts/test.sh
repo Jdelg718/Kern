@@ -19,4 +19,7 @@ make -C "$REPO_ROOT/main/qr/test" run
 echo "Running core tests..."
 make -C "$REPO_ROOT/main/core/test" run
 
+echo "Running storage browser message tests..."
+make -C "$REPO_ROOT/tests" run
+
 echo "All tests passed!"
